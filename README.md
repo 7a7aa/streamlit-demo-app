@@ -18,7 +18,6 @@ A simple interactive web application built using Streamlit.
 
 ## Run the App
 
-```bash
 
 streamlit run app.py
 <img width="908" height="855" alt="image" src="https://github.com/user-attachments/assets/ceec499b-e52f-4d4c-94d7-6eff6e0472f3" />
